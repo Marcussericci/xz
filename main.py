@@ -1,8 +1,8 @@
 def show_menu():
+    print("=== КАЛЬКУЛЯТОР ===")
     print("1. Сложение")
     print("2. Вычитание")
     print("0. Выход")
-
 def main():
     print("Калькулятор v0.1.0")
     show_menu()
